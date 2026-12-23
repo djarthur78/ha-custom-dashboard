@@ -1,0 +1,1 @@
+import{r}from"./ErrorBoundary-COr_lmy-.js";function t(){const[t,e]=r.useState(()=>Date.now());return r.useEffect(()=>{const r=setInterval(()=>e(Date.now()),1e3);return()=>clearInterval(r)},[]),t}function e(r){if("number"!=typeof r&&"string"!=typeof r)return null;if("string"==typeof r&&!r.trim())return null;const t=Number(r);return Number.isFinite(t)?t:null}export{e as f,t as u};
