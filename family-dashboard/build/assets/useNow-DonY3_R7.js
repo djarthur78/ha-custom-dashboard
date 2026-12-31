@@ -1,0 +1,1 @@
+import{r}from"./ErrorBoundary-BL5re_oJ.js";function t(){const[t,e]=r.useState(()=>Date.now());return r.useEffect(()=>{const r=setInterval(()=>e(Date.now()),1e3);return()=>clearInterval(r)},[]),t}export{t as u};

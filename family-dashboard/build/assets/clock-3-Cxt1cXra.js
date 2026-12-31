@@ -1,1 +1,0 @@
-import{o as r}from"./ErrorBoundary-B_L1kF9F.js";const o=r("clock-3",[["path",{d:"M12 6v6h4",key:"135r8i"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]);export{o as C};
