@@ -1,0 +1,1 @@
+import{r}from"./ErrorBoundary-Dd-j8W0T.js";function t(){const[t,e]=r.useState(()=>Date.now());return r.useEffect(()=>{const r=setInterval(()=>e(Date.now()),1e3);return()=>clearInterval(r)},[]),t}export{t as u};
